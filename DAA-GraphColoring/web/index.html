@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Graph Coloring Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Graph Coloring Visualizer</h1>
+
+  <div id="controls">
+    <div class="control-group">
+      <label>Number of Vertices:</label>
+      <input type="number" id="vertexCount" min="1" value="5">
+      <button id="setVertices">Set Vertices</button>
+    </div>
+
+    <div class="control-group">
+      <label>Enter Edge (u v):</label>
+      <input type="number" id="u" placeholder="u">
+      <input type="number" id="v" placeholder="v">
+      <button id="addEdge">Add Edge</button>
+    </div>
+
+    <div class="control-group">
+      <button id="colorGraph">Color Graph</button>
+      <button id="resetGraph">Reset Graph</button>
+    </div>
+  </div>
+
+  <canvas id="graphCanvas" width="900" height="500"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
